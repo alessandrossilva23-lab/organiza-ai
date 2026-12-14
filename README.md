@@ -1,6 +1,6 @@
 # Organiza Aí
 
-App mobile (React Native + Expo) para organizar grupos, participantes e tarefas.
+App mobile (React Native ) para organizar grupos, participantes e tarefas.
 
 ## Estrutura de pastas
 
